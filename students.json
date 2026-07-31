@@ -1,0 +1,17 @@
+[
+    {
+        "roll": "1475",
+        "name": "SABAVATH UPENDAR",
+        "age": 21,
+        "marks": [
+            98.0,
+            79.0,
+            100.0,
+            64.0,
+            87.0
+        ],
+        "total": 428.0,
+        "percentage": 85.6,
+        "grade": "A"
+    }
+]

@@ -1,0 +1,6 @@
+# School Management System Requirements
+
+Python >= 3.10
+
+# This project uses only Python Standard Library modules.
+# No external packages are required.
